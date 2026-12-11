@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BeLight Academy//BeLight Days//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:belight-days-20270111T053000Z-0@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270111T053000Z
+DTEND:20270111T060000Z
+SUMMARY:Tag 1: Ankommen. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 1: Ankommen. BeLight Days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belight-days-20270112T053000Z-1@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270112T053000Z
+DTEND:20270112T060000Z
+SUMMARY:Tag 2: Blick auf die Wurzeln. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 2: Blick auf die Wurzeln. BeLight Days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belight-days-20270113T053000Z-2@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270113T053000Z
+DTEND:20270113T060000Z
+SUMMARY:Tag 3: Erkennen. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 3: Erkennen. BeLight Days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belight-days-20270114T053000Z-3@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270114T053000Z
+DTEND:20270114T060000Z
+SUMMARY:Tag 4: Glaubenssätze. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 4: Glaubenssätze. BeLight Days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belight-days-20270115T053000Z-4@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270115T053000Z
+DTEND:20270115T060000Z
+SUMMARY:Tag 5: Tiefere Selbsterkenntnis. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 5: Tiefere Selbsterkenntnis. BeLight Days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belight-days-20270116T083000Z-5@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270116T083000Z
+DTEND:20270116T100000Z
+SUMMARY:Tag 6: Loslassen. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 6: Loslassen. BeLight Days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belight-days-20270117T083000Z-6@belight-academy.com
+DTSTAMP:20261211T120000Z
+DTSTART:20270117T083000Z
+DTEND:20270117T100000Z
+SUMMARY:Tag 7: Rückkehr mit einer Entscheidung. BeLight Days
+DESCRIPTION:Live mit Florian Bauer über Zoom. Den Link bekommst du per E-Mail und in der WhatsApp-Gruppe.
+LOCATION:Online über Zoom (Link per E-Mail)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tag 7: Rückkehr mit einer Entscheidung. BeLight Days
+END:VALARM
+END:VEVENT
+END:VCALENDAR
